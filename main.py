@@ -1,4 +1,8 @@
-"""Santa's Tip: The empty milk glass proves Santa came; the surviving gingerbread man is reframed as a tip, so eating it becomes collecting payment. Running this script validates the entry length, writes it to /output/entry.txt, and prints it."""
+"""Santa's Tip: The empty milk glass proves Santa came; the surviving
+gingerbread man is reframed as a tip, so eating it becomes collecting
+payment. Running this script validates the entry length, writes it to
+/output/entry.txt, reads it back, and prints it.
+"""
 
 import os
 
